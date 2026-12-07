@@ -1,0 +1,20 @@
+{
+  "name": "robotframework_archivelibrary",
+  "package": "robotframework-archivelibrary",
+  "version": "1.0.0",
+  "title": "مكتبة robotframework_archivelibrary — مكتبة ArchiveLibrary للغة APL للغة APL",
+  "description": "مكتبة ArchiveLibrary للغة APL. كلمات عربية للغة APL تلف حزمة ArchiveLibrary.",
+  "entry": "robotframework_archivelibrary_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotframework-archivelibrary"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotframework_archivelibrary"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_archivelibrary"
+}
